@@ -1,0 +1,49 @@
+{
+  "workspace_setup_notes": "Buat 4 tiket ini di Jira Developer Site agar demo 50% -> 100% langsung hidup!",
+  "past_episodes_done": [
+    {
+      "key": "EP-11",
+      "status": "Done",
+      "summary": "[EP-11] Setup Audio Murah untuk Konten Kreator di Kamar Kos",
+      "labels": [
+        "youtube_education",
+        "Top-Performer"
+      ],
+      "description": "Tips memilih mic dynamic budget, posisi jarak mic, dan noise gate di Premiere Pro."
+    },
+    {
+      "key": "EP-12",
+      "status": "Done",
+      "summary": "[EP-12] Panduan Dasar Color Grading Video di Premiere Pro untuk Pemula",
+      "labels": [
+        "youtube_education"
+      ],
+      "description": "Belajar Lumetri Color dari nol: exposure, white balance, skin tone, dan pemakaian LUT."
+    },
+    {
+      "key": "EP-13",
+      "status": "Done",
+      "summary": "[EP-13] Cara Menulis Skrip Video Edukasi Biar Retensi Tembus 70%",
+      "labels": [
+        "youtube_education",
+        "Top-Performer"
+      ],
+      "description": "Struktur 3 babak, curiosity loop, dan pacing visual setiap 5 detik."
+    }
+  ],
+  "live_demo_ticket": {
+    "key": "EP-14",
+    "status": "In Review",
+    "summary_before": "[EP-14] Tips Editing Cepat & Color Grading untuk Pemula",
+    "summary_after": "[EP-14] Workflow Editing 5 Menit: Potong Waktu Render & Grading Jadi Setengahnya",
+    "labels": [
+      "youtube_education"
+    ],
+    "description_before": "Outline video: Intro sapaan biasa, bahas shortcut Premiere Pro dan dasar color grading. Penutup ajak subscribe.",
+    "description_after": "Hook langsung tunjukkan timeline sebelum/sesudah hemat 50% waktu edit. 3 trik proxy & adjustment layer. Integrasi sponsor LutPack Pro (kode CREATE20). CTA download preset di deskripsi.",
+    "attachments_to_test": [
+      "sample_ep14_before_revision.srt (memicu skor ~48% NEEDS REVISION)",
+      "sample_ep14_after_revision.srt (memicu skor ~94% READY TO SHIP)"
+    ]
+  }
+}

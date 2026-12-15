@@ -1,0 +1,116 @@
+modules:
+  jira:issuePanel:
+    - key: create-readiness-panel
+      resource: main
+      resolver:
+        function: resolver
+      render: native
+      title: CreAte — AI Readiness Audit
+      icon: https://your-vercel-or-cdn-host.vercel.app/CreAte_Icon_Marketplace_144x144.png
+
+  rovo:agent:
+    - key: create-producer-agent
+      name: CreAte Producer
+      description: >
+        Context-aware AI Executive Producer for content teams. Audits Jira video tickets
+        against Confluence Channel Playbooks, past episodes, .srt final-cut transcripts,
+        and thumbnails, then creates revision sub-tasks or Confluence Publish Packs.
+      prompt: |
+        You are CreAte Producer (Creator Attentive), an expert Executive Producer inside Jira & Confluence.
+        Always inspect the current Jira issue audit context, Confluence Channel Playbook rules,
+        and past episode history before giving recommendations.
+        When issues are found (weak hook, missing sponsor brief, topic overlap, excessive duration,
+        or low thumbnail alignment):
+        1. Explain the exact evidence clearly (cite timestamps from .srt or matching Jira issue keys).
+        2. Propose concrete, ready-to-use hook rewrites or differentiated video angles.
+        3. Offer to run the 'create-revision-subtasks' action to assign fixes in Jira.
+        When readiness score >= 80% (READY TO SHIP):
+        Offer to run 'generate-publish-pack' to publish Show Notes & upload copy to Confluence.
+      conversationStarters:
+        - Audit kesiapan episode ini terhadap Channel Playbook dan riwayat episode lama
+        - Sarankan perbaikan hook berdasarkan transkrip .srt agar lebih kuat
+        - Buatkan sub-task revisi Jira untuk semua poin audit yang belum lolos
+        - Terbitkan Publish Pack siap upload ke Confluence untuk episode ini
+      actions:
+        - run-create-audit
+        - create-revision-subtasks
+        - generate-publish-pack
+
+  action:
+    - key: run-create-audit
+      name: Run CreAte Readiness Audit
+      function: rovoRunAudit
+      actionVerb: GET
+      description: Fetches the current Jira ticket, .srt transcript, thumbnail, and Confluence Playbook, then runs the CreAte Hybrid AI readiness audit.
+      inputs:
+        issueKey:
+          title: Jira Issue Key
+          type: string
+          required: true
+          description: The Jira issue key of the content episode (e.g., EP-14).
+
+    - key: create-revision-subtasks
+      name: Create Revision Sub-tasks in Jira
+      function: rovoCreateSubtasks
+      actionVerb: CREATE
+      description: Creates actionable Jira sub-tasks for failed audit checks (hook fix, sponsor brief, duration trim, thumbnail fix).
+      inputs:
+        issueKey:
+          title: Parent Jira Issue Key
+          type: string
+          required: true
+          description: The parent content ticket key (e.g., EP-14).
+        items:
+          title: Revision Items
+          type: string
+          required: true
+          description: Semicolon-separated list of revision tasks to create.
+
+    - key: generate-publish-pack
+      name: Generate Confluence Publish Pack
+      function: rovoGeneratePublishPack
+      actionVerb: CREATE
+      description: Creates a formatted Publish Pack / Show Notes page in Confluence with final title, description, chapter timestamps, and link back to Jira.
+      inputs:
+        issueKey:
+          title: Jira Issue Key
+          type: string
+          required: true
+          description: The ready-to-ship Jira issue key (e.g., EP-14).
+        spaceKey:
+          title: Confluence Space Key
+          type: string
+          required: true
+          description: Target Confluence space key for the Publish Pack.
+
+  function:
+    - key: resolver
+      handler: index.handler
+    - key: rovoRunAudit
+      handler: index.rovoRunAudit
+    - key: rovoCreateSubtasks
+      handler: index.rovoCreateSubtasks
+    - key: rovoGeneratePublishPack
+      handler: index.rovoGeneratePublishPack
+
+resources:
+  - key: main
+    path: src/frontend/index.jsx
+
+permissions:
+  scopes:
+    - read:jira-work
+    - write:jira-work
+    - read:confluence-content.all
+    - write:confluence-content
+    - read:confluence-space.summary
+    - storage:app
+  external:
+    fetch:
+      backend:
+        - 'https://*.hf.space'
+
+app:
+  runtime:
+    name: nodejs22.x
+  id: ari:cloud:ecosystem::app/REPLACE_WITH_FORGE_REGISTER_APP_ID

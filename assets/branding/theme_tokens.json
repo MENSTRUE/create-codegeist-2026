@@ -1,0 +1,59 @@
+{
+  "brand": {
+    "name": "CreAte",
+    "fullName": "CreAte \u2014 Creator Attentive",
+    "tagline": "Build with context. Ship with confidence.",
+    "mascot": "Attentive Studio Cat inside Tangerine C Emblem with Play-Button Headphones"
+  },
+  "light": {
+    "primary": "#F58A1F",
+    "onPrimary": "#122347",
+    "primaryContainer": "#FFF0DB",
+    "onPrimaryContainer": "#3A1E00",
+    "secondary": "#122347",
+    "onSecondary": "#FFFFFF",
+    "background": "#F8FAFC",
+    "onBackground": "#122347",
+    "surface": "#FFFFFF",
+    "onSurface": "#122347",
+    "surfaceVariant": "#EDF2F7",
+    "onSurfaceVariant": "#526482",
+    "outline": "#D5DFEC",
+    "status": {
+      "readyText": "#15803D",
+      "readyBg": "#DCFCE7",
+      "warningText": "#B45309",
+      "warningBg": "#FEF3C7",
+      "blockedText": "#DC2626",
+      "blockedBg": "#FEE2E2"
+    }
+  },
+  "dark": {
+    "primary": "#FFA63E",
+    "onPrimary": "#1A1000",
+    "primaryContainer": "#4D2800",
+    "onPrimaryContainer": "#FFDDB8",
+    "secondary": "#8CB4FF",
+    "onSecondary": "#0B1B3D",
+    "background": "#0B1221",
+    "onBackground": "#F1F5F9",
+    "surface": "#131E35",
+    "onSurface": "#F1F5F9",
+    "surfaceVariant": "#1B2A4A",
+    "onSurfaceVariant": "#94A3B8",
+    "outline": "#2A3B5E",
+    "status": {
+      "readyText": "#4ADE80",
+      "readyBg": "#0F2E1D",
+      "warningText": "#FBBF24",
+      "warningBg": "#33240B",
+      "blockedText": "#F87171",
+      "blockedBg": "#3B1418"
+    }
+  },
+  "typography": {
+    "headingFont": "Plus Jakarta Sans, Inter, sans-serif",
+    "bodyFont": "Inter, Roboto, sans-serif",
+    "monoFont": "JetBrains Mono, monospace"
+  }
+}

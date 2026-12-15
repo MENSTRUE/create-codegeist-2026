@@ -1,0 +1,16 @@
+﻿.env
+.env.*
+!.env.example
+node_modules/
+forge-app/dist/
+forge-app/build/
+.forge/
+npm-debug.log*
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.zip
+.DS_Store
+Thumbs.db
+.vscode/

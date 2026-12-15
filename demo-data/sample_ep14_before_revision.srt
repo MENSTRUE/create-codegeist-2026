@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:04,500
+Halo guys, apa kabar semuanya, kembali lagi di channel saya hari ini.
+
+2
+00:00:08,100 --> 00:00:14,000
+Sebelum kita mulai videonya, jangan lupa subscribe dulu dan nyalakan lonceng ya.
+
+3
+00:00:18,200 --> 00:02:10,000
+Jadi hari ini kita mau ngobrol santai soal dasar color grading video di Premiere Pro untuk pemula.
+
+4
+00:02:14,000 --> 00:05:30,000
+Pertama kita buka panel Lumetri Color lalu atur exposure, contrast, dan white balance pelan-pelan.
+
+5
+00:05:34,000 --> 00:09:42,000
+Nah itu dia tutorial hari ini, semoga bermanfaat ya guys dan sampai jumpa di video berikutnya!

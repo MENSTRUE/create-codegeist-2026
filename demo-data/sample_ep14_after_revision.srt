@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:05,200
+Kenapa proses editing kamu masih makan waktu 4 jam padahal bisa selesai dalam 30 menit dengan hasil warna sinematik?
+
+2
+00:00:05,400 --> 00:00:13,500
+Di video ini saya bongkar 3 trik workflow proxy dan adjustment layer yang langsung memangkas waktu edit sampai setengahnya.
+
+3
+00:00:14,000 --> 00:02:20,000
+Langkah pertama adalah menggunakan preset timeline otomatis dan shortcut ripple delete agar pemotongan jeda mati selesai dalam hitungan detik.
+
+4
+00:02:21,000 --> 00:04:15,000
+Untuk tahap warna biar tidak perlu grading ulang satu per satu, saya pakai LutPack Pro — kamu bisa pakai kode promo CREATE20 dari link di deskripsi untuk diskon khusus.
+
+5
+00:04:16,000 --> 00:05:45,000
+Langkah terakhir aktifkan smart render dan export template. Unduh preset gratis di kolom deskripsi dan klik subscribe untuk workflow produksi minggu depan!

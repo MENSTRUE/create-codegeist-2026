@@ -1,0 +1,49 @@
+/* CreAte — Creator Attentive | Official Web & Custom UI Theme Tokens */
+:root,
+[data-theme="light"] {
+  --create-primary: #F58A1F;
+  --create-on-primary: #122347;
+  --create-primary-soft: #FFF0DB;
+  --create-secondary: #122347;
+  --create-on-secondary: #FFFFFF;
+
+  --create-bg: #F8FAFC;
+  --create-surface: #FFFFFF;
+  --create-surface-variant: #EDF2F7;
+  --create-text-primary: #122347;
+  --create-text-secondary: #526482;
+  --create-outline: #D5DFEC;
+
+  --create-status-ready-text: #15803D;
+  --create-status-ready-bg: #DCFCE7;
+  --create-status-warn-text: #B45309;
+  --create-status-warn-bg: #FEF3C7;
+  --create-status-block-text: #DC2626;
+  --create-status-block-bg: #FEE2E2;
+
+  --create-radius-sm: 8px;
+  --create-radius-md: 12px;
+  --create-radius-lg: 16px;
+}
+
+[data-theme="dark"] {
+  --create-primary: #FFA63E;
+  --create-on-primary: #1A1000;
+  --create-primary-soft: #4D2800;
+  --create-secondary: #8CB4FF;
+  --create-on-secondary: #0B1B3D;
+
+  --create-bg: #0B1221;
+  --create-surface: #131E35;
+  --create-surface-variant: #1B2A4A;
+  --create-text-primary: #F1F5F9;
+  --create-text-secondary: #94A3B8;
+  --create-outline: #2A3B5E;
+
+  --create-status-ready-text: #4ADE80;
+  --create-status-ready-bg: #0F2E1D;
+  --create-status-warn-text: #FBBF24;
+  --create-status-warn-bg: #33240B;
+  --create-status-block-text: #F87171;
+  --create-status-block-bg: #3B1418;
+}
