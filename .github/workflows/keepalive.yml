@@ -1,4 +1,4 @@
-name: Keep CreAte HF AI Space Warm
+﻿name: Keep CreAte HF AI Space Warm
 on:
   schedule:
     # Ping every 12 hours during Codegeist 2026 judging so HF Space never sleeps
@@ -11,4 +11,4 @@ jobs:
     steps:
       - name: Ping CreAte AI Engine /health
         run: |
-          curl -f -s https://YOUR-USERNAME-create-ai-engine.hf.space/health || exit 1
+          curl -f -s https://-create-ai-engine.hf.space/health || exit 1
